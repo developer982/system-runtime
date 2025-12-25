@@ -62,7 +62,7 @@
     "karma-script-launcher": "1.0.0",
     "lint-staged": "15.2.0",
     "load-grunt-tasks": "5.1.0",
-    "mocha": "10.2.0",
+    "mocha": "10.8.2",
     "prettier": "2.8.8"
   }
 }
